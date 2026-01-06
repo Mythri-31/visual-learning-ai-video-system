@@ -1,0 +1,59 @@
+SCENE 1:
+Title: How API Authentication Works
+
+Elements:
+- Large title text
+
+Animation:
+- Fade in
+- Stay for 3 seconds
+- Fade out
+
+
+SCENE 2:
+Elements:
+- Client box (left)
+- API Server box (right)
+
+Animation:
+- Boxes appear one by one
+
+
+SCENE 3:
+Elements:
+- Arrow from client to server
+- Text: API Request (No Auth)
+
+Animation:
+- Arrow moves left to right
+- Text appears above arrow
+
+
+SCENE 4:
+Elements:
+- Cross mark ❌
+- Text: Access Denied
+
+Animation:
+- Cross appears
+- Text fades in
+
+
+SCENE 5:
+Elements:
+- Arrow with key icon 🔑
+- Text: API Key / Token
+
+Animation:
+- Arrow moves left to right
+- Key text appears
+
+
+SCENE 6:
+Elements:
+- Check mark ✅
+- Text: Access Granted
+
+Animation:
+- Fade in check mark
+- Fade in text
